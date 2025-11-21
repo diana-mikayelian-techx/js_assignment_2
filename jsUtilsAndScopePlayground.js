@@ -219,7 +219,7 @@ var hoistedExpressionVar = function () {
 hoistedExpressionVar();
 console.log("");
 
-// --- Function expression + let ---
+// Function expression + let
 try {
   hoistedExpressionLet();
   // ReferenceError → let in TDZ
